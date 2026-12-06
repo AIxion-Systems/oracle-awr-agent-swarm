@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AWR Report for DB: DEMODB, Inst: DEMODB1, Snaps: 1001-1002 (Synthetic 19c Demo)</title>
+</head>
+<body>
+<h1>WORKLOAD REPOSITORY report for</h1>
+<!-- Synthetic Oracle 19c AWR Report for demonstration and testing only. No real database data. -->
+
+<table border="1" summary="This table displays database instance information">
+<tr><th>DB Name</th><th>DB Id</th><th>Instance</th><th>Inst num</th><th>Startup Time</th><th>Release</th><th>RAC</th><th>CDB</th></tr>
+<tr><td>DEMODB</td><td>3141592653</td><td>DEMODB1</td><td>1</td><td>01-Nov-26 03:15</td><td>19.24.0.0.0</td><td>YES</td><td>YES</td></tr>
+</table>
+
+<table border="1" summary="This table displays host information">
+<tr><th>Host Name</th><th>Platform</th><th>CPUs</th><th>Cores</th><th>Sockets</th><th>Memory (GB)</th></tr>
+<tr><td>db-demo-01.example.invalid</td><td>Linux x86 64-bit</td><td>16</td><td>8</td><td>2</td><td>128.00</td></tr>
+</table>
+
+<table border="1" summary="This table displays snapshot information">
+<tr><th></th><th>Snap Id</th><th>Snap Time</th><th>Sessions</th><th>Cursors/Session</th><th>Instances</th></tr>
+<tr><td>Begin Snap:</td><td>1001</td><td>01-Dec-26 09:00:00</td><td>142</td><td>18.4</td><td>2</td></tr>
+<tr><td>End Snap:</td><td>1002</td><td>01-Dec-26 10:00:00</td><td>148</td><td>19.1</td><td>2</td></tr>
+<tr><td>Elapsed:</td><td></td><td>60.00 (mins)</td><td></td><td></td><td></td></tr>
+<tr><td>DB Time:</td><td></td><td>6.87 (mins)</td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Instance Efficiency Percentages (Target 100%)</h2>
+<table border="1" summary="This table displays instance efficiency percentages">
+<tr><td>Buffer Nowait %:</td><td>99.98</td><td>Redo NoWait %:</td><td>100.00</td></tr>
+<tr><td>Buffer  Hit   %:</td><td>98.40</td><td>In-memory Sort %:</td><td>99.50</td></tr>
+<tr><td>Library Hit   %:</td><td>99.65</td><td>Soft Parse %:</td><td>98.20</td></tr>
+<tr><td>Execute to Parse %:</td><td>89.40</td><td>Latch Hit %:</td><td>99.91</td></tr>
+<tr><td>Parse CPU to Parse Elapsd %:</td><td>96.10</td><td>% Non-Parse CPU:</td><td>98.80</td></tr>
+</table>
+
+<h2>Top 10 Foreground Events by Total Wait Time</h2>
+<table border="1" summary="This table displays top 10 foreground events by total wait time">
+<tr><th>Event</th><th>Waits</th><th>Total Wait Time (sec)</th><th>Avg Wait (ms)</th><th>% DB time</th><th>Wait Class</th></tr>
+<tr><td>DB CPU</td><td></td><td>280.0</td><td></td><td>68.0</td><td></td></tr>
+<tr><td>db file sequential read</td><td>14500</td><td>60.9</td><td>4.2</td><td>14.8</td><td>User I/O</td></tr>
+<tr><td>log file sync</td><td>9800</td><td>27.4</td><td>2.8</td><td>6.7</td><td>Commit</td></tr>
+<tr><td>db file scattered read</td><td>1900</td><td>15.6</td><td>8.2</td><td>3.8</td><td>User I/O</td></tr>
+<tr><td>gc cr block 2-way</td><td>8200</td><td>9.8</td><td>1.2</td><td>2.4</td><td>Cluster</td></tr>
+<tr><td>SQL*Net more data from client</td><td>4100</td><td>4.5</td><td>1.1</td><td>1.1</td><td>Network</td></tr>
+</table>
+
+<h2>Tablespace IO Stats</h2>
+<table border="1" summary="This table displays tablespace IO statistics">
+<tr><th>Tablespace</th><th>Reads</th><th>Av Reads/s</th><th>Av Rd(ms)</th><th>Av Blks/Rd</th><th>Writes</th><th>Av Writes/s</th><th>Buffer Waits</th><th>Av Buf Wt(ms)</th></tr>
+<tr><td>APP_DEMO_DATA</td><td>11200</td><td>3</td><td>4.3</td><td>1.4</td><td>2400</td><td>1</td><td>18</td><td>1.1</td></tr>
+<tr><td>APP_DEMO_IDX</td><td>5100</td><td>1</td><td>3.9</td><td>1.0</td><td>1100</td><td>0</td><td>6</td><td>0.9</td></tr>
+<tr><td>UNDOTBS1</td><td>650</td><td>0</td><td>2.8</td><td>1.0</td><td>3200</td><td>1</td><td>2</td><td>0.7</td></tr>
+</table>
+
+<h2>File IO Stats</h2>
+<table border="1" summary="This table displays file IO statistics">
+<tr><th>Tablespace</th><th>Filename</th><th>Reads</th><th>Av Reads/s</th><th>Av Rd(ms)</th><th>Av Blks/Rd</th><th>Writes</th><th>Av Writes/s</th><th>Buffer Waits</th><th>Av Buf Wt(ms)</th></tr>
+<tr><td>APP_DEMO_DATA</td><td>/u02/oradata/DEMODB/app_demo_01.dbf</td><td>8900</td><td>2</td><td>4.4</td><td>1.5</td><td>1850</td><td>1</td><td>14</td><td>1.1</td></tr>
+<tr><td>APP_DEMO_IDX</td><td>/u02/oradata/DEMODB/app_idx_01.dbf</td><td>5100</td><td>1</td><td>3.9</td><td>1.0</td><td>1100</td><td>0</td><td>6</td><td>0.9</td></tr>
+<tr><td>UNDOTBS1</td><td>/u02/oradata/DEMODB/undotbs01.dbf</td><td>650</td><td>0</td><td>2.8</td><td>1.0</td><td>3200</td><td>1</td><td>2</td><td>0.7</td></tr>
+</table>
+
+<h2>SQL ordered by Elapsed Time</h2>
+<table border="1" summary="This table displays SQL ordered by elapsed time">
+<tr><th>Elapsed Time (s)</th><th>Executions</th><th>Elapsed Time per Exec (s)</th><th>%Total</th><th>%CPU</th><th>%IO</th><th>SQL Id</th><th>SQL Module</th><th>SQL Text</th></tr>
+<tr><td>48.50</td><td>1200</td><td>0.04</td><td>11.8</td><td>72.0</td><td>24.0</td><td>2a3b4c5d6e7f8</td><td>ORDER_SVC</td><td>SELECT order_id, status FROM app_demo.orders WHERE customer_id = :b1</td></tr>
+<tr><td>31.20</td><td>450</td><td>0.07</td><td>7.6</td><td>65.0</td><td>31.0</td><td>7g8h9j0k1m2n3</td><td>INV_SVC</td><td>SELECT sku, qty FROM app_demo.inventory WHERE warehouse_id = :b1</td></tr>
+</table>
+
+<h2>SQL ordered by Gets</h2>
+<table border="1" summary="This table displays SQL ordered by buffer gets">
+<tr><th>Buffer Gets</th><th>Executions</th><th>Gets per Exec</th><th>%Total</th><th>Elapsed Time (s)</th><th>%CPU</th><th>%IO</th><th>SQL Id</th><th>SQL Text</th></tr>
+<tr><td>4200000</td><td>1200</td><td>3500.0</td><td>19.2</td><td>48.50</td><td>72.0</td><td>24.0</td><td>2a3b4c5d6e7f8</td><td>SELECT order_id, status FROM app_demo.orders WHERE customer_id = :b1</td></tr>
+</table>
+
+<h2>SQL ordered by Reads</h2>
+<table border="1" summary="This table displays SQL ordered by physical reads">
+<tr><th>Physical Reads</th><th>Executions</th><th>Reads per Exec</th><th>%Total</th><th>Elapsed Time (s)</th><th>%CPU</th><th>%IO</th><th>SQL Id</th><th>SQL Text</th></tr>
+<tr><td>18500</td><td>450</td><td>41.1</td><td>14.5</td><td>31.20</td><td>65.0</td><td>31.0</td><td>7g8h9j0k1m2n3</td><td>SELECT sku, qty FROM app_demo.inventory WHERE warehouse_id = :b1</td></tr>
+</table>
+
+<h2>SGA Target Advisory</h2>
+<table border="1" summary="This table displays SGA target advisory">
+<tr><th>SGA Target Size (M)</th><th>SGA Size Factor</th><th>Est DB Time (s)</th><th>Est Physical Reads</th></tr>
+<tr><td>32768</td><td>1.00</td><td>412</td><td>128400</td></tr>
+<tr><td>40960</td><td>1.25</td><td>404</td><td>124900</td></tr>
+</table>
+</body>
+</html>
