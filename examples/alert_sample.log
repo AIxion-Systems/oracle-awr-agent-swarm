@@ -1,0 +1,14 @@
+2026-12-03T09:14:22.418+01:00
+Synthetic Oracle 19c Alert Log excerpt for DEMODB1 (db-demo-01.example.invalid) — demo data only.
+2026-12-03T09:18:05.112+01:00
+ORA-01555 caused by SQL statement below (SQL ID: 9x8y7z6w5v4u3, Query Duration=1420 sec, SCN: 0x00000000048a11c0):
+SELECT /*+ DEMO_REPORT */ o.order_id, l.amount FROM app_demo.orders o JOIN app_demo.order_lines l ON o.order_id = l.order_id WHERE o.created_dt >= :b1
+2026-12-03T09:24:41.805+01:00
+ORA-00060: Deadlock detected. See Note 60.1 at My Oracle Support for Troubleshooting ORA-60 Errors. More info in file /u01/app/oracle/diag/rdbms/demodb/DEMODB1/trace/DEMODB1_ora_12480.trc.
+2026-12-03T09:31:19.004+01:00
+ORA-01652: unable to extend temp segment by 128 in tablespace TEMP_DEMO
+2026-12-03T09:42:08.551+01:00
+ORA-01555 caused by SQL statement below (SQL ID: 9x8y7z6w5v4u3, Query Duration=1510 sec, SCN: 0x00000000048a99e4):
+SELECT /*+ DEMO_REPORT */ o.order_id, l.amount FROM app_demo.orders o JOIN app_demo.order_lines l ON o.order_id = l.order_id WHERE o.created_dt >= :b1
+2026-12-03T09:47:33.290+01:00
+ORA-01652: unable to extend temp segment by 128 in tablespace TEMP_DEMO

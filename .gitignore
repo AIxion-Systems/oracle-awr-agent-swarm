@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local reports, logs, and secrets
+.env
+.env.*
+*.local.*
+*.trc
+*.trm
+*.log
+!examples/alert_sample.log
+*.html
+!examples/*.html
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
